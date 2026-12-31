@@ -4,6 +4,8 @@ Jogo de zumbis em blocos: explore de dia, melhore a base e sobreviva à noite. E
 
 **[Baixar o jogo para Windows](https://github.com/pedrovictorpina/ultima-vigilia/releases/latest)**
 
+**[Baixar o jogo para Android (APK)](https://github.com/pedrovictorpina/ultima-vigilia/releases/latest/download/Ultima-Vigilia.apk)**
+
 ## Como abrir
 
 1. Baixe o arquivo `.exe` da versão mais recente. Não precisa instalar.
